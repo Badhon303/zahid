@@ -22,34 +22,30 @@ const About = () => {
     <Wrapper id="about" {...getSectionAnimation}>
       <h2 className="heading-secondary">{title}</h2>
       <main className="flex flex-col items-center gap-16 lg:items-start lg:flex-row">
-        <div className="space-y-4 lg:w-3/5">
+        <div className="space-y-2 lg:w-3/5">
           <p>
-            Hi, my name is Vatsal Singh, a first-year MCA student at{' '}
+            My name is Zahid Hossain, currently working as First Assistant Vice
+            President at{' '}
             <Link
-              href="https://bhu.ac.in/"
+              href="https://fintechhub.com.bd/"
               target="_blank"
               className="text-accent"
             >
-              Banaras Hindu University
+              Fintech Hub Limited
             </Link>
-            .<br /> I'm an Artist as well as crazy full stack web developer who
-            wants to explore every tech stack.
+            .<br /> In my role, I develop and implement marketing strategies
+            that enhance client engagement and drive business growth across
+            various sectors.
           </p>
           <p>
-            Fast-forward to today, and I've had the privilege of working at a
-            start-up -{' '}
-            <Link
-              href="https://www.pixelwand.live/"
-              target="_blank"
-              className="text-accent"
-            >
-              Pixelwand
-            </Link>
-            .
+            I specialize in building strong relationships with clients,
+            conducting market research, and identifying opportunities for
+            improvement. My goal is to leverage innovative solutions to meet
+            diverse client needs and contribute to our overall success.
           </p>
           <p>
-            My main focus these days is learning mobile development and finding
-            a decent job.
+            My main focus these days is to practice more of the corresponding
+            skills and tools.
           </p>
 
           {list && (

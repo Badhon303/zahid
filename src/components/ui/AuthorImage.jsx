@@ -10,7 +10,7 @@ const AuthorImage = ({ src, alt }) => {
         height={300}
         className="rounded shadow-xl"
       />
-      <div className="absolute inset-0 border-[3px] z-[-1] rounded border-accent translate-x-6 translate-y-6 group-hover:translate-x-4 group-hover:translate-y-4 duration-150 hidden sm:block"></div>
+      <div className="absolute inset-0 border-[3px] z-[-1] rounded border-black/50 translate-x-6 translate-y-6 group-hover:translate-x-4 group-hover:translate-y-4 duration-150 hidden sm:block"></div>
     </div>
   );
 };

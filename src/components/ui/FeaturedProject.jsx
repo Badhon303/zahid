@@ -21,14 +21,14 @@ const FeaturedProject = ({
     <>
       <motion.div
         className={cn(
-          'relative hidden lg:block  min-h-[280px] sm:min-h-[360px] h-full overflow-hidden lg:overflow-visible rounded-lg lg:rounded-xl shadow-lg lg:shadow-none text-center lg:text-right',
+          'relative hidden lg:block min-h-[280px] sm:min-h-[360px] h-full overflow-hidden lg:overflow-visible rounded-lg lg:rounded-xl shadow-lg lg:shadow-none text-center lg:text-right bg-white',
           align === 'left' && 'lg:text-left'
         )}
         {...rest}
       >
         <div
           className={cn(
-            'w-full lg:max-w-[60%] absolute inset-0 h-full -z-20 lg:z-0 lg:object-contain rounded overflow-hidden shadow-2xl group',
+            'w-full lg:max-w-[50%] absolute inset-0 h-full -z-20 lg:z-0 lg:object-contain rounded-lg overflow-hidden group',
 
             align === 'left' && 'ml-auto'
           )}
@@ -38,7 +38,7 @@ const FeaturedProject = ({
             alt={name}
             width={720}
             height={480}
-            className="object-cover w-full h-full transition-transform duration-200 group-hover:scale-105"
+            className="object-fit w-full h-full transition-transform duration-200 group-hover:scale-105"
             placeholder="blur"
             blurDataURL={blurImageURL}
           />
@@ -50,7 +50,7 @@ const FeaturedProject = ({
         </div>
         <div
           className={cn(
-            'lg:max-w-[45%] space-y-2 lg:space-y-5 w-full h-full p-5 lg:p-0',
+            'lg:max-w-[50%] space-y-2 lg:space-y-5 w-full h-full p-5 lg:p-0',
             'absolute lg:top-1/2 lg:-translate-y-1/2 lg:right-0',
             'lg:h-auto left-0 lg:left-auto top-0 right-auto lg:bg-none lg:text-inherit',
             'flex flex-col justify-end',
@@ -58,7 +58,7 @@ const FeaturedProject = ({
             align === 'left' && 'lg:left-0'
           )}
         >
-          <div>
+          <div className="px-5">
             <div className="font-mono hidden lg:block text-accent capitalize text-xs lg:mb-2.5">
               featured project
             </div>
@@ -73,7 +73,7 @@ const FeaturedProject = ({
             </h2>
           </div>
 
-          <div className="rounded-sm lg:bg-bg-secondary lg:shadow-lg lg:p-5">
+          <div className="rounded-sm lg:bg-bg-secondary lg:p-5">
             <div
               className={cn(
                 'lg:max-w-sm text-dark-1 lg:text-inherit text-sm lg:text-base',
@@ -92,12 +92,17 @@ const FeaturedProject = ({
 
           <p
             className={cn(
-              'font-mono text-[10px] text-accent lg:text-accent lg:text-xs justify-center capitalize flex flex-wrap gap-2 lg:gap-x-5 items-center lg:justify-end',
+              'font-mono text-[10px] text-accent lg:text-accent lg:text-xs justify-center capitalize flex flex-wrap gap-2 lg:gap-x-2 items-center lg:justify-end mx-auto',
               align === 'left' && 'lg:justify-start'
             )}
           >
             {tags.map((tag) => (
-              <span key={tag.replaceAll(' ', '')}>{tag}</span>
+              <span
+                className="border rounded-lg p-1 bg-accent text-white"
+                key={tag.replaceAll(' ', '')}
+              >
+                {tag}
+              </span>
             ))}
           </p>
 
@@ -187,7 +192,12 @@ const FeaturedProject = ({
             )}
           >
             {tags.map((tag) => (
-              <span key={tag.replaceAll(' ', '')}>{tag}</span>
+              <span
+                className="border rounded-lg p-1 bg-accent text-white"
+                key={tag.replaceAll(' ', '')}
+              >
+                {tag}
+              </span>
             ))}
           </p>
 

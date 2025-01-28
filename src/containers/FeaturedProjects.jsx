@@ -11,7 +11,7 @@ const FeaturedProjects = () => {
   return (
     <Wrapper id="projects" {...getSectionAnimation}>
       <div className="mb-20 space-y-3 text-center lg:text-left">
-        <h2 className="heading-secondary !mb-0 capitalize">
+        <h2 className="heading-secondary !mb-0 capitalize text-center">
           {featuredProjectsSection.title}
         </h2>
 
@@ -20,7 +20,7 @@ const FeaturedProjects = () => {
         </p>
       </div>
 
-      <div className="space-y-10 md:space-y-16 lg:space-y-36">
+      <div className="space-y-10 md:space-y-16 lg:space-y-28">
         {featuredProjectsSection.projects.map((project, i) => (
           <FeaturedProject
             key={project.id}

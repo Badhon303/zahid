@@ -79,7 +79,7 @@ const Hero = () => {
           initial="hidden"
           animate="show"
           href={cta?.url ?? '#'}
-          className={`mt-5 xs:mt-8 md:mt-10 ${
+          className={`mt-3 xs:mt-5 md:mt-6 ${
             cta.hideInDesktop ? 'md:hidden' : ''
           }`}
           sameTab={cta?.sameTab}

@@ -5,7 +5,7 @@ export const skillsSection = {
   skills: [
     {
       id: getId(),
-      title: 'full stack development',
+      title: 'Offshore marketing and sales',
       // animation lottie file: https://lottiefiles.com/
       lottie: {
         light: '/lotties/frontend.json',
@@ -17,24 +17,24 @@ export const skillsSection = {
         'Creating RESTful APIs using Express for backend development',
       ],
       softwareSkills: [
-        // iconify icons: https://icon-sets.iconify.design/
-        { name: 'html-5', icon: 'vscode-icons:file-type-html' },
-        { name: 'CSS-3', icon: 'vscode-icons:file-type-css' },
-        { name: 'sass', icon: 'vscode-icons:file-type-sass' },
-        { name: 'javaScript', icon: 'vscode-icons:file-type-js-official' },
         {
-          name: 'typeScript',
-          icon: 'vscode-icons:file-type-typescript-official',
+          name: 'International Sales',
+          icon: 'emojione-v1:globe-showing-americas',
         },
-        { name: 'nodejs', icon: 'logos:nodejs-icon' },
-        { name: 'prisma', icon: 'vscode-icons:file-type-prisma' },
-        { name: 'reactjs', icon: 'logos:react' },
-        { name: 'nextjs', icon: 'logos:nextjs-icon' },
-        // { name: 'angularjs', icon: 'logos:angular-icon' },
-        { name: 'tailwindcss', icon: 'logos:tailwindcss-icon' },
-        { name: 'redux', icon: 'logos:redux' },
-        { name: 'database', icon: 'vscode-icons:file-type-sql' },
-        { name: 'jest', icon: 'vscode-icons:file-type-jest' },
+        { name: 'Strategic Partnerships', icon: 'twemoji:handshake' },
+        { name: 'OEM Management', icon: 'twemoji:factory' },
+        { name: 'Online Advertising', icon: 'twemoji:globe-with-meridians' },
+        { name: 'Analytical Skills', icon: 'twemoji:bar-chart' },
+        { name: 'Mergers & Acquisitions (M&A)', icon: 'twemoji:money-bag' },
+        { name: 'Requirements Analysis', icon: 'twemoji:clipboard' },
+        { name: 'Advertising', icon: 'twemoji:megaphone' },
+        { name: 'Financial Analysis', icon: 'twemoji:money-with-wings' },
+        { name: 'Market Research', icon: 'twemoji:chart-increasing' },
+        { name: 'Business Analysis', icon: 'twemoji:briefcase' },
+        { name: 'Business Communications', icon: 'twemoji:e-mail' },
+        { name: 'Business Development', icon: 'twemoji:rocket' },
+        { name: 'Microsoft Office', icon: 'vscode-icons:file-type-word' },
+        { name: 'Team Management', icon: 'twemoji:busts-in-silhouette' },
       ],
     },
     {

@@ -3,15 +3,16 @@ export const aboutSection = {
   // Paragraphs need to be changed from `/containers/About.tsx`
   // Because it wasn't possible to insert anchor tags like this
   list: {
-    title: 'Here are a few technologies I’ve been working with recently:',
+    title:
+      'I have always tried to keep my skills and capabilities relevant and up-to-date. I am now practicing:',
     items: [
-      'NextJs',
-      'TailwindCSS',
-      'ExpressJs',
-      'AI/ML',
-      'Prisma',
-      'CSS Animations',
+      'International Sales',
+      'Strategic Partnerships',
+      'ExpressJsOEM Management',
+      'Business Analysis',
+      'Online Advertising',
+      'Mergers & Acquisitions (M&A)',
     ],
   },
-  img: '/vatsal-singh.png',
+  img: '/about_zahid_bhaia.png',
 };

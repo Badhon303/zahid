@@ -12,8 +12,8 @@ const Skill = ({ lottie, title, skills, points, className = '', ...rest }) => {
       {...rest}
     >
       {/* Left */}
-      <div className="space-y-14 lg:w-1/2">
-        <h3 className="mb-5 text-2xl text-center capitalize sm:text-3xl">
+      <div className="space-y-14 lg:w-2/3">
+        <h3 className="mb-5 text-2xl text-center capitalize sm:text-2xl">
           {title}
         </h3>
 

@@ -21,17 +21,17 @@ const TabList = ({ experiences }) => {
           left: `calc(${activeExperience}*120px)`,
         }
       : {
-          top: `calc(${activeExperience}*2.5rem)`,
+          top: `calc(${activeExperience}*3rem)`,
         };
 
   return (
     <div className="flex flex-col sm:flex-row text-sm md:text-base gap-6 md:gap-10 min-h-[250px]">
       {/* Sidebar */}
-      <div className="font-mono text-xs sm:text-sm relative flex justify-start sm:flex-col overflow-scroll sm:overflow-auto sm:min-w-[180px]">
+      <div className="font-mono text-xs sm:text-sm relative flex justify-start sm:flex-col overflow-scroll sm:overflow-auto sm:min-w-[220px] gap-2">
         {experiences.map(({ company }, i) => (
           <button
             key={getId()}
-            className={`h-10 min-w-[120px] sm:w-auto sm:px-5 sm:!text-left capitalize hover:bg-accent-light hover:text-accent focus:outline-none focus:bg-accent-light focus:text-accent ${
+            className={`h-10 min-w-[120px] sm:w-auto sm:px-5 sm:!text-left hover:bg-accent-light hover:text-accent focus:outline-none focus:bg-accent-light focus:text-accent ${
               i === activeExperience ? 'text-accent' : ''
             }`}
             onClick={() => setActiveExperience(i)}
@@ -62,7 +62,7 @@ const TabList = ({ experiences }) => {
           </p>
         </div>
 
-        <ul className="space-y-2">
+        <ul className="space-y-2 text-[15px]">
           {tasks.map((task) => (
             <ListItem key={getId()}>{task}</ListItem>
           ))}

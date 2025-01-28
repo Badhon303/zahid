@@ -1,7 +1,7 @@
 import { getId } from '@/lib/utils/helper';
 
 const featuredProjectsSection = {
-  title: "projects i've worked on",
+  title: 'Projects I have worked on',
   projects: [
     {
       id: getId(),
