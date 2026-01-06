@@ -41,6 +41,7 @@ const FeaturedProject = ({
             className="object-fit w-full h-full transition-transform duration-200 group-hover:scale-105"
             placeholder="blur"
             blurDataURL={blurImageURL}
+            unoptimized={true}
           />
           <Link
             href={`${url}`}
@@ -149,6 +150,7 @@ const FeaturedProject = ({
             className="object-cover w-full h-full transition-transform duration-200 group-hover:scale-105"
             placeholder="blur"
             blurDataURL={blurImageURL}
+            unoptimized={true}
           />
           <Link
             href={`${url}`}
